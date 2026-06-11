@@ -1,0 +1,11 @@
+Qué información muestra cada comando.
+Por qué es útil conocer información del sistema cuando se administra un servidor.
+uname -a
+whoami
+
+uname -a: Muestra información completa del sistema operativo, 
+como el nombre del kernel, versión, arquitectura del procesador 
+y nombre del equipo.
+
+whoami: Muestra el nombre del usuario que está ejecutando la 
+sesión actual.

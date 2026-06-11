@@ -1,0 +1,5 @@
+No exponer los datos personales en sitios web peligrosos. 
+Proteger credenciales.
+Usar conexiones seguras.
+Evitar descargar software de piratas o de paginas de dudosa procedencia.
+Limitar acceso a información sensible.
